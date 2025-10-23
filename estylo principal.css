@@ -1,0 +1,98 @@
+/* ======= ESTILOS GENERALES ======= */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #111;
+    color: #f5f5f5;
+}
+
+/* ======= CABECERA ======= */
+header {
+    background: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 3px solid #c70000;
+}
+
+.logo {
+    font-size: 1.5em;
+    color: #c70000;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #c70000;
+}
+
+.btn-agendar {
+    background: #c70000;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.btn-agendar:hover {
+    background: #ff2a2a;
+}
+
+/* ======= SECCIÓN PRINCIPAL ======= */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(180deg, #000, #1a1a1a);
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    color: #c70000;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 1.2em;
+    color: #ccc;
+}
+
+.hero button {
+    background: #c70000;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #ff2a2a;
+}
+
+/* ======= PIE DE PÁGINA ======= */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #000;
+    color: #888;
+    border-top: 2px solid #c70000;
+}

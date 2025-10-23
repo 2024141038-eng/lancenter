@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Lan Center Kronos</title>
+    <link rel="stylesheet" href="estylo principal.css">
+
+    <style>
+        main {
+            padding: 40px 20px;
+            text-align: center;
+            background-color: #111;
+            color: #eee;
+        }
+
+        h1 {
+            color: #ff2222;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p.intro {
+            color: #ccc;
+            margin-bottom: 40px;
+        }
+
+        .recuadros {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .item {
+            background-color: #222;
+            border: 2px solid #d50000;
+            border-radius: 10px;
+            width: 45%;
+            min-width: 280px;
+            padding: 10px;
+            box-shadow: 0 0 10px rgba(213, 0, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+
+        .item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 20px rgba(213, 0, 0, 0.6);
+        }
+
+        .item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .item h3 {
+            color: #ff3333;
+            margin-top: 5px;
+            font-size: 1.2em;
+        }
+
+        .item p {
+            color: #ddd;
+            font-size: 0.95em;
+        }
+
+        @media (max-width: 768px) {
+            .item {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">LAN CENTER KRONOS</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="precios.html">Precios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="agendar.html" class="btn-agendar">Agendar Cita</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Bienvenido a Lan Center Kronos</h1>
+        <p class="intro">
+            Tu espacio ideal para jugar, crear contenido y conectarte con la mejor tecnología.  
+            ¡Descubre por qué somos la mejor opción!
+        </p>
+
+        <section class="recuadros">
+            <div class="item">
+                <img src="internet cabinas.jpg" alt="Equipos modernos">
+                <h3>Equipos de Alta Gama</h3>
+                <p>Contamos con PCs y consolas de última generación para garantizar el mejor rendimiento y experiencia de juego.</p>
+            </div>
+
+            <div class="item">
+                <img src="ambiente.jpg" alt="Ambiente gamer">
+                <h3>Ambiente Gamer</h3>
+                <p>Espacios diseñados para la comodidad y concentración, con iluminación LED y sonido envolvente.</p>
+            </div>
+
+            <div class="item">
+                <img src="estreaing.jpg" alt="Zona streaming">
+                <h3>Zona Streaming</h3>
+                <p>Área equipada con cámaras, micrófonos y fondos profesionales para grabar o transmitir en vivo.</p>
+            </div>
+
+            <div class="item">
+                <img src="torneos.jpg" alt="Torneos y eventos">
+                <h3>Torneos y Eventos</h3>
+                <p>Participa en competencias, torneos y actividades exclusivas para gamers y creadores de contenido.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Lan Center Kronos | Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>

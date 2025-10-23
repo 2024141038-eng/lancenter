@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Lan Center Kronos</title>
+    <link rel="stylesheet" href="estylo principal.css">
+
+    <style>
+        main {
+            padding: 40px 20px;
+            text-align: center;
+            color: #eee;
+            background-color: #111;
+        }
+
+        h1 {
+            color: #ff2222;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .servicios {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .servicio {
+            background-color: #222;
+            border: 2px solid #d50000;
+            border-radius: 10px;
+            width: 45%;
+            min-width: 280px;
+            padding: 15px;
+            box-shadow: 0 0 10px rgba(213, 0, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .servicio:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 20px rgba(213, 0, 0, 0.6);
+        }
+
+        .servicio img {
+            width: 100%;
+            border-radius: 8px;
+            height: 180px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .servicio h3 {
+            color: #ff4444;
+            margin: 10px 0 8px;
+        }
+
+        .servicio p {
+            color: #ddd;
+            font-size: 0.95em;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 768px) {
+            .servicio {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">LAN CENTER KRONOS</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html" class="activo">Servicios</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="precios.html">Precios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="agendar.html" class="btn-agendar">Agendar Cita</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Nuestros Servicios</h1>
+        <p>En Lan Center Kronos ofrecemos todo lo que necesitas para disfrutar de la mejor experiencia gamer y digital.</p>
+
+        <section class="servicios">
+            <div class="servicio">
+                <img src="premiun.jpg" alt="Cabinas de Internet">
+                <h3>Cabinas de Internet</h3>
+                <p>Espacios equipados con computadoras de alto rendimiento y conexión de fibra óptica para navegación, juegos y trabajo en línea.</p>
+            </div>
+
+            <div class="servicio">
+                <img src="torneos.jpg" alt="Torneos Gamer">
+                <h3>Torneos Gamer</h3>
+                <p>Organizamos torneos de tus juegos favoritos como Dota 2, Valorant, CS2 y más. Compite y gana premios en nuestra arena.</p>
+            </div>
+
+            <div class="servicio">
+                <img src="impresora.jpg" alt="Impresiones y Copias">
+                <h3>Impresiones y Copias</h3>
+                <p>Servicio rápido y de calidad para tus documentos, trabajos universitarios o materiales gráficos, a precios accesibles.</p>
+            </div>
+
+            <div class="servicio">
+                <img src="soporte tecnico.jpg" alt="Soporte Técnico">
+                <h3>Soporte Técnico</h3>
+                <p>Revisamos y optimizamos tus equipos, instalamos software y ayudamos con cualquier problema técnico que tengas.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Lan Center Kronos | Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
